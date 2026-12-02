@@ -1,0 +1,17 @@
+This calculator app was made thanks to the following resources: 
+
+Pixel-Art by:  me
+
+Font: 
+    Public Pixel by GGBotNet (CC0)
+    Artist: GGBotNet
+    Link: https://ggbot.itch.io/public-pixel-font
+    License: CC0
+    Disclaimer: This font is provided for free use and is not affiliated with the author.
+
+
+Music by: ChillMindscapes (itch.io user) (CC0)  
+    Artist: ChillMindscapes
+    Link: https://itch.io/profile/chillmindscapes
+    License: CC0
+    Disclaimer: This music is provided for free use and is not affiliated with the artist.

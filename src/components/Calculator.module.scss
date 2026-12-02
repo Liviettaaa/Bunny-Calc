@@ -1,0 +1,132 @@
+.calculatorWindowOuter {
+  width: 310px;
+  height: 370px;
+  background-color: #242448;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.displayOuter {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.displayInner {
+    width: 216px;
+    height: 131px;
+    background: url("../images/display.png") lightgray 50% / cover no-repeat;
+}
+
+.keypadButton{
+    width: 50px;
+    height: 30px;
+    background: url("../images/normalButton.png") lightgray 50% / cover no-repeat;
+    background-color: transparent !important;
+}
+
+.keypadButton:active  {
+    opacity: 0.5;   
+   .keypadButtonLabel {
+         color: pink;
+         text-decoration: wavy;
+    }
+}
+
+.keypadButtonLabel {
+    color:white;
+    font-family: 'Public Pixel', sans-serif;    
+}
+
+.bnuy {
+    position: relative;
+    display: flex;
+    justify-content: left;
+}
+
+.blinkEye {
+    position: absolute;
+    top: 80px;
+    left: -32px;
+    z-index: 99;
+}
+
+.bnuyImage {
+    position: absolute;
+    top: 30px;
+    left: -120px;
+}
+
+.displayInputBox {
+    background: url("../images/display.png") lightgray 50% / cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+}
+
+.displayInput {
+    width: 90%;
+    height: 80%;
+    background: transparent;
+    border: none;
+    color: white;
+    font-family: 'Public Pixel', sans-serif;
+    font-size: 24px;
+    text-align: right;
+}
+
+.titleBar {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    background-color:  #242448;
+    padding: 4px 8px;
+    font-family: 'Public Pixel', sans-serif;
+}
+
+.titleBarTitle {
+    color: white;
+    font-size: 14px;
+    margin-right: auto;
+}
+
+.creditsButton {
+    background-color: transparent;
+    border: none;
+    color: yellow;
+    font-family: 'Public Pixel', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.creditsOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.creditsContent {
+    background-color: #242448;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    color: white;
+    font-family: 'Public Pixel', sans-serif;
+    font-size: 10px;
+}
+
+.titleCreditsAuthor {
+    color: yellowgreen;
+    font-family: 'Public Pixel', sans-serif;
+    font-size: 16px;
+    margin-bottom: 10px;
+}

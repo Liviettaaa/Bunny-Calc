@@ -1,0 +1,48 @@
+{
+  "name": "Bunny Calc",
+  "productName": "Bunny Calc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "calculator app with a cute bunny theme",
+  "keywords": [],
+  "license": "MIT",
+  "author": {
+    "name": "Livia"
+  },
+  "main": ".vite/build/main.cjs",
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "release": "electron-forge release",
+    "lint": "oxlint && oxfmt --check",
+    "lint:fix": "oxlint --fix && oxfmt --write"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^8.0.1",
+    "@electron-forge/maker-deb": "^8.0.1",
+    "@electron-forge/maker-rpm": "^8.0.1",
+    "@electron-forge/maker-squirrel": "^8.0.1",
+    "@electron-forge/maker-zip": "^8.0.1",
+    "@electron-forge/plugin-auto-unpack-natives": "^8.0.1",
+    "@electron-forge/plugin-fuses": "^8.0.1",
+    "@electron-forge/plugin-vite": "^8.0.1",
+    "@electron/fuses": "^2.1.3",
+    "electron": "45.3.3",
+    "oxfmt": "^0.41.0",
+    "oxlint": "^1.94.0",
+    "sass-embedded": "^1.108.2",
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.15.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "bootstrap": "^5.3.9",
+    "electron-squirrel-startup": "^1.0.1",
+    "react": "^19.3.1",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^19.3.1",
+    "react-redux": "^9.3.1",
+    "redux": "^5.0.1"
+  }
+}
